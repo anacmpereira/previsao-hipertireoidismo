@@ -1,7 +1,9 @@
 # previsao-hipertireoidismo
 Desenvolvimento de um modelo de Machine Learning para classificação e previsão de hipertireoidismo a partir de dados clínicos e laboratoriais, com comparação de algoritmos e otimização de hiperparâmetros
 
-# Previsão de Hipertireoidismo com Machine Learning
+![Gráfico de barras](imagens/diagnostico_sexo.png)
+![Curva ROC-AUC](imagens/curva_roc_rf.png)
+![Comportamento variáveis](imagens/tsh_tt4_fti.png)
 
 ## Sobre o projeto
 
